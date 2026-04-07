@@ -1,6 +1,8 @@
 # Conway's Game of Life
 
-A Java/Swing implementation of Conway's Game of Life.
+A Java animation implementation of Conway's Game of Life.
+Wanted to animate it as a fun little project to learn more about Java and Swing.
+
 
 ## Rules
 

@@ -79,5 +79,14 @@ public class GameOfLife {
     
     public int getGeneration() {
         return generation;
-    }    
+    }
+    public int getHeight() {
+        return height;
+    }
+    public int getWidth() {
+        return width;
+    }
+    public boolean isAlive(int i, int j){
+        return currentgen[i][j];
+    }
 }

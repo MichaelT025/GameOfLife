@@ -5,6 +5,7 @@ public class GamePanel extends JPanel {
     GameOfLife game;
     int cellSize;
     Timer timer;
+    public Runnable onTick=()->{};
     
     public GamePanel(GameOfLife game, int cellSize) {
         this.game = game;
@@ -13,6 +14,7 @@ public class GamePanel extends JPanel {
         timer = new Timer(120, e -> {
             game.tick();
             repaint();
+            onTick.run();
         });
         timer.start();
     }

@@ -17,7 +17,7 @@ public class GameOfLife {
         // each cell has a 30% chance of starting out alive
         for (int i = 0; i < height; i++) {
             for (int j = 0; j < width; j++) {
-                currentgen[i][j] = Math.random() < 0.3;
+                currentgen[i][j] = Math.random() < 0.1;
             }
         }
     }
@@ -79,6 +79,9 @@ public class GameOfLife {
     
     public int getGeneration() {
         return generation;
+    }
+    public void setGeneration(int generation) {
+        this.generation = generation;
     }
     public int getHeight() {
         return height;
